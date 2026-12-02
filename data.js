@@ -2819,6 +2819,7 @@ const data = {
 	  { number: "0256", title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0256.png", extra: "" },
 	  { number: "0257", title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0257.png", extra: "" },
 	  { number: "0258", title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0258.png", extra: "" },
+	  { number: "0259", title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0259.png", extra: "" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
