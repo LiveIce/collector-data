@@ -2820,6 +2820,7 @@ const data = {
 	  { number: "0257", title: "Bully Goat", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0257.png", extra: "Torque<br>2026" },
 	  { number: "0258", title: "Carrinho", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0258.png", extra: "Hyper Rocker<br>2026" },
 	  { number: "0259", title: "Piledriver", desc: "Julkalender 1/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0259.png", extra: "Diecast<br>2007" },
+	  { number: "0260", title: "La Fasta", desc: "Julkalender 2/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0260.png", extra: "Diecast<br>2014" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
