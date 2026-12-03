@@ -2816,8 +2816,8 @@ const data = {
 	  { number: "0246", title: "Batmobile", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0246.png", extra: "2025" },
 	  { number: "0247", title: "Batwing", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0247.png", extra: "Batplane<br>2026" },
 	  { number: "0248", title: "Pass 'n Go", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0248.png", extra: "Monopoly<br>2026" },
-	  { number: "0249", title: "Pagani Zonda R", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0249.png", extra: "HW Exotics<br>2023" },
-	  { number: "0250", title: "'17 Pagani Huayra Roadster", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0250.png", extra: "HW Roadsters<br>2023" },
+	  { number: "0249", title: "Pagani Zonda R", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0249.png", extra: "Exotics<br>2023" },
+	  { number: "0250", title: "'17 Pagani Huayra Roadster", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0250.png", extra: "Roadsters<br>2023" },
 	  { number: "0251", title: "Chevy Picku '69", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0251.png", extra: "Custom<br>2025" },
 	  { number: "0252", title: "Lotis Cortina", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0252.png", extra: "Team HWS<br>2026" },
 	  { number: "0253", title: "Street Truck", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0253.png", extra: "McDonald's Happy Meal<br>2003" },
@@ -2828,6 +2828,7 @@ const data = {
 	  { number: "0258", title: "Carrinho", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0258.png", extra: "Hyper Rocker<br>2026" },
 	  { number: "0259", title: "Piledriver", desc: "Julkalender 1/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0259.png", extra: "Diecast<br>2007" },
 	  { number: "0260", title: "La Fasta", desc: "Julkalender 2/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0260.png", extra: "Diecast<br>2014" },
+	  { number: "0261", title: "Maximum Leeway", desc: "Julkalender 3/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0261.png", extra: "Night Storm Series<br>2015" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
