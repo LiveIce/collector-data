@@ -756,7 +756,7 @@ const data = {
 	  { number: 72, title: "Checklist 2", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/Generations/Kort72a.jpg", extra: "Framsida<br>1994" },
 	  { number: 72, title: "Checklist 2", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/Generations/Kort72b.jpg", extra: "Baksida<br>1994" },
     ],
-  "Star Trek Master Series": [
+  "Star Trek Master Series 🚧": [
       { number: 1, title: "Captain James T Kirk", desc: "Signature Card", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/StarTrekMasterSeries/Kort1a.jpg", extra: "Framsida<br>1993" },
 	  { number: 1, title: "Captain James T Kirk", desc: "Signature Card", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/StarTrekMasterSeries/Kort1b.jpg", extra: "Baksida<br>1993" },
 	  { number: 7, title: "Ensign Pavel Andreivich Chekov", desc: "Original Series", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/StarTrekMasterSeries/Kort7a.jpg", extra: "Framsida<br>1993" },
@@ -789,7 +789,7 @@ const data = {
 	  { number: 34, title: "Advanced Warp Drive", desc: "The Next Generation", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/StarTrekMasterSeries/Kort34a.jpg", extra: "Framsida<br>1993" },
 	  { number: 34, title: "Advanced Warp Drive", desc: "The Next Generation", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/StarTrek/StarTrekMasterSeries/Kort34b.jpg", extra: "Baksida<br>1993" },
     ],
-  "The 4400": [
+  "The 4400 🚧": [
       { number: 6, title: "Dennia Ryland", desc: "NTAC", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/The4400/Kort6a.jpg", extra: "Framsida<br>2007" },
 	  { number: 6, title: "Dennia Ryland", desc: "NTAC", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/The4400/Kort6b.jpg", extra: "Baksida<br>2007" },
 	  { number: 7, title: "Maia Skouris", desc: "The Returnees", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BlandadeKort/The4400/Kort7a.jpg", extra: "Framsida<br>2007" },
@@ -2847,6 +2847,8 @@ const data = {
 	  { number: "0259", title: "Piledriver", desc: "Julkalender 1/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0259.png", extra: "Diecast<br>2007" },
 	  { number: "0260", title: "La Fasta", desc: "Julkalender 2/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0260.png", extra: "Diecast<br>2014" },
 	  { number: "0261", title: "Maximum Leeway", desc: "Julkalender 3/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0261.png", extra: "Night Storm Series<br>2015" },
+	  { number: "0262", title: "What-4-2", desc: "Julkalender 4/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0262.png", extra: "Thrill Racers Ice Series<br>2012" },
+	  { number: "0263", title: "Sir Ominous", desc: "Julkalender 5/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0263.png", extra: "Justice League Cyborg<br>2017" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
