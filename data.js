@@ -2849,6 +2849,8 @@ const data = {
 	  { number: "0261", title: "Maximum Leeway", desc: "Julkalender 3/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0261.png", extra: "Night Storm Series<br>2015" },
 	  { number: "0262", title: "What-4-2", desc: "Julkalender 4/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0262.png", extra: "Thrill Racers Ice Series<br>2012" },
 	  { number: "0263", title: "Sir Ominous", desc: "Julkalender 5/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0263.png", extra: "Justice League Cyborg<br>2017" },
+	  { number: "0264", title: "Street Cleaver", desc: "Julkalender 6/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0264.png", extra: "City Works<br>2015" },
+	  { number: "0265", title: "Silver Bullet", desc: "Julkalender 6/24 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0265.png", extra: "Large Charge Aeroflash<br>2005" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
