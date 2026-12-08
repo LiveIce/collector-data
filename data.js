@@ -19223,7 +19223,9 @@ const data = {
 	  { number: 4379, title: "Thore Skogman", desc: "Tre Da'r På Luffen<br>Varför Är Himlen Blå<br>Vilda Matilda<br>I Lantlig Miljö", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04379.jpg", extra: "1965" },
 	  { number: 4380, title: "Thore Skogman", desc: "Fröken Johansson Och Jag<br>Häxdansen<br>Bilgalen<br>Du Menar Väl Allvar Alvar", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04380.jpg", extra: "1960" },
 	  { number: 4381, title: "Thore Skogman", desc: "Surströmmingspolkan<br>En Pite'pilt Med Pite'palt<br>Gåsmarsch<br>Kräftan Och Månen Och Kärleken", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04381.jpg", extra: "1964" },
-	  { number: 4382, title: "Thore Skogman", desc: "Jämtgubben<br>Det Skall Vara En Vals<br>Tänk Om Jag Kunde Spela Dragspel Som Calle Jularbo<br>Hambo Med Britt Mari", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04382.jpg", extra: "1961" },	  
+	  { number: 4382, title: "Thore Skogman", desc: "Jämtgubben<br>Det Skall Vara En Vals<br>Tänk Om Jag Kunde Spela Dragspel Som Calle Jularbo<br>Hambo Med Britt Mari", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04382.jpg", extra: "1961" },
+	  { number: 4383, title: "Peter Cetera And Amy Grant", desc: "The Next Time I Fall<br>Holy Moly", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04383.jpg", extra: "1986" },
+	  { number: 4384, title: "Joe Jackson", desc: "Stranger Than Fiction<br>Drowning", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04384.jpg", extra: "1991" },
     ]
   },	  
     "Frimärken": {
