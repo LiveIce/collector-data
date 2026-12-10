@@ -2888,6 +2888,7 @@ const data = {
 	  { number: "0266", title: "Driftsta", desc: "Julkalender 7/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0266.png", extra: "Art Cars Serie<br>2014" },
 	  { number: "0267", title: "Sharkruiser", desc: "Julkalender 8/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0267.png", extra: "Speed Demons Serie<br>1986" },
 	  { number: "0268", title: "Mad Mike Drift Attack", desc: "Julkalender 9/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0268.png", extra: "Modified Serie<br>2022" },
+	  { number: "0269", title: "Asphalt Assault", desc: "Julkalender 10/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0269.png", extra: "Code Cars Serie<br>2003" },
     ],	  
     "Hot Wheels 2024 💎": [
       { number: 1, title: "", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/HotWheels2024/Kort1.jpg", extra: "" },
