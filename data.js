@@ -18968,6 +18968,7 @@ const data = {
 	  { number: 4384, title: "Joe Jackson", desc: "Stranger Than Fiction<br>Drowning", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04384.jpg", extra: "1991" },
 	  { number: 4385, title: "Princess", desc: "I'll Keep On Loving You", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04385.jpg", extra: "1986" },
 	  { number: 4386, title: "Kenny Thomas", desc: "Thinking About Your Love", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04386.jpg", extra: "1991" },
+	  { number: 4387, title: "Feargal Sharkey", desc: "Women And I<br>I'll Take It Back (Live)", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/VinylSinglar/S04387.jpg", extra: "1991" },
     ]
   },	  
     "Frimärken": {
