@@ -19914,6 +19914,10 @@ const data = {
 	  { number: "0267", title: "Sharkruiser", desc: "Julkalender 8/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0267.png", extra: "Speed Demons Serie<br>1986" },
 	  { number: "0268", title: "Mad Mike Drift Attack", desc: "Julkalender 9/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0268.png", extra: "Modified Serie<br>2022" },
 	  { number: "0269", title: "Asphalt Assault", desc: "Julkalender 10/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0269.png", extra: "Code Cars Serie<br>2003" },
+	  { number: "0270", title: "Nitro Doorslammer", desc: "Julkalender 11/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0270.png", extra: "Track Stars Serie<br>2012" },
+	  { number: "0271", title: "Poison Arrow", desc: "Julkalender 12/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0271.png", extra: "Police Pursuit Serie<br>2013" },
+	  { number: "0272", title: "H2GO", desc: "Julkalender 13/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0272.png", extra: "Daredevil Racers Serie<br>2012" },
+	  { number: "0273", title: "Hiway Hauler 2", desc: "Julkalender 13/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0273.png", extra: "City Works Serie<br>2014" },
     ],	  
     "Lego Speed Champions 💎": [
       { number: 76900, title: "Koenigsegg Jesko", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansSamlingar/LegoSpeedChampions/76900.jpg", extra: "2021" },
