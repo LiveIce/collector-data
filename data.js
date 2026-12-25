@@ -19926,6 +19926,10 @@ const data = {
 	  { number: "0279", title: "Drift Rod", desc: "Julkalender 19/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0279.png", extra: "Drift Race Serie<br>2016" },
 	  { number: "0280", title: "Speed Dozer", desc: "Julkalender 20/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0280.png", extra: "City Works Serie<br>2013" },
 	  { number: "0281", title: "Epic Fast", desc: "Julkalender 20/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0281.png", extra: "Night Storm Serie<br>2014" },
+	  { number: "0282", title: "Duel Fueler", desc: "Julkalender 21/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0282.png", extra: "4-Lane Elimination Race Serie<br>2011" },
+	  { number: "0283", title: "Med-Evil", desc: "Julkalender 22/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0283.png", extra: "4-Lane Elimination Race Serie<br>2011" },
+	  { number: "0284", title: "Med-Evil", desc: "Julkalender 23/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0284.png", extra: "4-Lane Elimination Race Serie<br>2011" },
+	  { number: "0285", title: "Med-Evil", desc: "Julkalender 24/12 2026", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansBilar/0285.png", extra: "4-Lane Elimination Race Serie<br>2011" },
     ],	  
     "Lego Speed Champions 💎": [
       { number: 76900, title: "Koenigsegg Jesko", desc: "", img: "https://raw.githubusercontent.com/LiveIce/collector-data/refs/heads/main/BriansSamlingar/LegoSpeedChampions/76900.jpg", extra: "2021" },
